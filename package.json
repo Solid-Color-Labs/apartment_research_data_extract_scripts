@@ -1,0 +1,20 @@
+{
+  "name": "apartment_research_data_extract_scripts",
+  "version": "1.0.0",
+  "description": "Scripts to extract available apartments from apartment website",
+  "homepage": "https://github.com/Solid-Color-Labs/apartment_research_data_extract_scripts#readme",
+  "bugs": {
+    "url": "https://github.com/Solid-Color-Labs/apartment_research_data_extract_scripts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Solid-Color-Labs/apartment_research_data_extract_scripts.git"
+  },
+  "license": "ISC",
+  "author": "Oliver Klesing",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
